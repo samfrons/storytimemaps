@@ -68,12 +68,8 @@ const TARGETS = [
   { slug: 'jewish-businesses', path: '/jewish-businesses', ...MAP_READY },
   { slug: 'frankfurt', path: '/frankfurt', ...MAP_READY },
   { slug: 'education', path: '/education' },
-  // /plaques is deliberately absent. Its hero is
-  // public/plaques/lightburn/e-braun-300x200-field.svg, a gitignored output of
-  // `plaques:cut` — which shells out to Inkscape at a hardcoded macOS path and
-  // so cannot run on a deploy. Capturing the page locally would produce a card
-  // showing a plaque that the deployed page does not show. It falls back to the
-  // homepage card until the hero renders in production.
+  // /plaques has no card of its own yet and falls back to the homepage card. Its
+  // hero SVG is now tracked in git, so the page can be added here when wanted.
   { slug: 'exhibit-vision', path: '/exhibit-vision' },
   { slug: 'collaborate', path: '/collaborate' },
 ]

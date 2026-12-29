@@ -58,7 +58,11 @@ __pycache__/
 # 240KB-635KB single unioned path (text already converted), so they are large,
 # binary-ish and re-render exactly from the scripts + scripts/fonts/. The older
 # berlin-style/brass-style set was tracked and it only ever produced noisy diffs.
-public/plaques/lightburn/
+public/plaques/lightburn/*
+# Exceptions: the /plaques page shows these two, and `plaques:cut` needs Inkscape,
+# so a deploy cannot render them.
+!public/plaques/lightburn/e-braun-300x200-field.svg
+!public/plaques/lightburn/a-breslauer-300x100-field.svg
 public/plaques/premium/
 plaque-scratch/
 
